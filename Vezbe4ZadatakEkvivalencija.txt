@@ -1,0 +1,7 @@
+Validna klasa ekvivalencije1, Ulaz[1-1500] Izlaz[195] -> 750
+Validna klasa ekvivalencije2, Ulaz[1501-5000] Izlaz[295] -> 3250
+Validna klasa ekvivalencije3, Ulaz[5001+] Izlaz[0] -> 5001
+
+Nevalidna klasa ekvivalencije1 Ulaz[Negativan broj] Izlaz[Greska] -> -10
+Nevalidna klasa ekvivalencije2 Ulaz[Tekstualni sadrzaj] Izlaz[Greska] -> "tekst"
+Nevalidna klasa ekvivalencije3 Ulaz[Specijalni karakter] Izlaz[Greska] -> @
